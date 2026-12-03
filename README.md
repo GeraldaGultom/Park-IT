@@ -1,38 +1,4 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/gqNSK9vH)
-# INSTITUT TEKNOLOGI DEL
-## UJIAN AKHIR SEMESTER
-**Semester IV, T.A. 2025/2026**
-
-| Informasi | Keterangan |
-| :--- | :--- |
-| **Hari, Tanggal** | Mei 2026 |
-| **Kode/ Nama Mata Kuliah** | 12S2203/Pemrograman Berorientasi Objek |
-| **Tipe Ujian** | Praktikum |
-| **Waktu Pengerjaan** | 240 Menit |
-| **Pengajar** | CHP, AMS |
-
----
-
-## Petunjuk Umum
-* Ujian dikerjakan secara individual.
-* Ujian bersifat terbuka(local source). Anda tidak diperkenankan untuk mengakses internet selama pengerjaan.
-* Perangkat ujian(Laptop) harus dalam mode pesawat, dan non aktifkan WiFi.
-* Tidak diperkenankan untuk *sharing* pekerjaan dengan mahasiswa manapun. Pekerjaan dengan tingkat kemiripan >80% dipandang sebagai plagiasi.
-* Setiap tindak kecurangan akan diproses sesuai dengan aturan yang berlaku. Integritas *source code* akan diperiksa dengan menggunakan JPlag.
-* Submission dan video presentasi anda akan berkontribusi sebesar 60% pada nilai akhir UAS.
-
-## Pengumpulan
-1. Penilaian dan pengumpulan dilakukan secara otomatis menggunakan GitHub Classroom.
-2. Setelah *submission deadline*, presentasikan pekerjaan anda dengan merekam layar (*full screen*) dan wajah anda.
-* Video harus menunjukkan wajah dan layar penuh.  
-* Jabarkan rationale implementasi, alir eksekusi, demonstrasi program, dan buktikan hasil di GitHub Classroom.
-* Presentasikan pekerjaan anda dalam video minimal 10 menit (1080p).  
-3. Upload video ke YouTube dengan *public*.
-4. Kirimkan link video melalui Google Form yang ditentukan paling lama pada hari berikutnya pukul 08.00 WIB.
-
----
-
-## F01 Park-IT
+## Park-IT
 Pada sesi ini anda diminta untuk menyelesaikan sebuah persoalan untuk menguji pengetahuan serta keterampilan anda dalam menerapkan berbagai konsep yang telah dipelajari.
 
 ### Case Study
@@ -50,20 +16,6 @@ Pada *repository* telah disediakan:
 * `persistence.xml`: Konfigurasi ulang (JDBC URL, Driver Class, kredensial) sesuai database Anda.
 * `pbo.f01.App`: Driver class utama.
 
----
-
-## Tugas & Penilaian
-
-### 1. Database Design (20 Poin)
-Gambarkan struktur basisdata yang sesuai dalam diagram Physical Data Model (PDM). *(Dinilai secara manual).*
-
-### 2. Entity Definition (20 Poin)
-Kembangkan entity classes yang representatif. Definisikan mapping menggunakan annotation atau `persistence.xml`. *(Dinilai secara manual).*
-
-### 3. Register Entities (20 Poin)
-Fitur penambahan data kendaraan dan area parkir melalui STDIN. 
-* Format Area: `area-add#<name>#<capacity>#<allowed_type>`
-* Format Kendaraan: `vehicle-add#<plate_number>#<owner>#<type>`
 
 <details>
 <summary><b>Lihat Test Cases Tugas 3</b></summary>
@@ -190,7 +142,6 @@ BK1234AB Chandro Pardede car
 | Informasi | Keterangan |
 | :--- | :--- |
 | **Nama** | Geralda Natali Gultom |
-| **NIM** | 12S24051 |
 | **Database** | H2 (embedded, file-based) |
 | **JPA Provider** | Hibernate 5.6.15 |
 
